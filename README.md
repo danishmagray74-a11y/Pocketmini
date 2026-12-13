@@ -1,6 +1,17 @@
-# Pocket Mini 1.0
+# Pocket Mini — Retro Android Browser Inspired by Opera Mini 4.4
 
-Pocket Mini is an independent Android browser inspired by Opera Mini 4.4 for Java phones. The interface is native Java with a system WebView per visited tab. No external Android libraries, accounts, advertising, analytics, subscriptions or bundled browsing services are required.
+Browse with the softkeys, numbered Speed Dial and page cursor of a Java ME (J2ME) phone. Pocket Mini brings those controls to Android 8.0 and newer using native Java views and Android System WebView.
+
+<p>
+  <img src="verification/start-360.png" width="224" alt="Pocket Mini Start Page with numbered Speed Dial and Google search">
+  <img src="verification/menu-360.png" width="224" alt="Pocket Mini softkey menu with a blue selection and shortcut numbers">
+</p>
+
+Press **5** to switch between page overview and zoom. Use **2, 4, 6 and 8** to scroll, or enable the virtual keypad under **Menu → Tools**. Save pages for offline reading, manage up to eight tabs and choose whether to load images on slow connections.
+
+Pocket Mini is an independent project with original artwork. It has no affiliation with Opera. The app has no advertising, analytics, subscriptions or third-party Android library dependencies.
+
+**Want to contribute?** Try a physical keypad, compare the layout with a period screenshot or test a download on a recent Android phone. The [contribution guide](CONTRIBUTING.md) covers reports and pull requests. See [test results](TESTS.md) and [design references](REFERENCES.md) for current coverage.
 
 ## Installation
 
@@ -10,7 +21,7 @@ For distribution, create and retain your own signing key. No keystore or passwor
 
 ## Build from source
 
-1. Open the extracted Pocket directory in Android Studio Meerkat 2024.3.1 or a later compatible version.
+1. Open the project root containing `settings.gradle` in Android Studio Meerkat 2024.3.1 or a later compatible version.
 2. Use JDK 17 for Gradle. Install Android SDK Platform 35, Build Tools 35.0.0 and Platform Tools. Let Studio create local.properties, or set ANDROID_HOME to the SDK directory.
 3. Sync Gradle and run the app on a device with a WebView provider. First sync needs network access to Gradle, Google Maven and Maven Central.
 
