@@ -1,0 +1,18 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 045821c752cb0940c969edd8e56be535d8c390aa41c5c208ae0113db3b243a99
+Signer #1 certificate SHA-1 digest: 1cdf951ff1baaee1ff1ed255216fd4d6efad783d
+Signer #1 certificate MD5 digest: 44cc5372458152476576c2e8fb6b2a9e
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: dc99402e04ab2bb063d005ff98c4c9c86733557e75faf90d14b3e648764b51b5
+Signer #1 public key SHA-1 digest: 168e457b350e3d89c49b3a763a13adf39cb95cb9
+Signer #1 public key MD5 digest: 968c365ae4c062ff86d629890fbfa53f
+3d17eec839fb8fa9b625695a296b06e642752332ee2052a27c3d187997f3c978  PocketMini.apk

@@ -1,0 +1,12 @@
+# Design references
+
+Research preceded the interface implementation. The following sources were consulted for proportions, colors and interaction patterns.
+
+- [Opera Mini 4.4 in the December 2011 download catalog](https://web.archive.org/web/20111210202355/http://www.opera.com/mobile/download/versions/). The archived English Java package manifest identifies version 4.4 and MIDP 2.0. No code, images, sounds, strings or fonts from the package were incorporated.
+- [Opera’s 2009 press resources](https://web.archive.org/web/20090626145217/http://www.opera.com/press/resources/) and [Mini 4.2 screenshot kit](https://web.archive.org/web/20090626145217id_/http://www.opera.com/media/presskit/Presskit-OperaMini4.2.zip). The Google and skin screenshots show the narrow red title strip, light corner logo area, dark red scroll track, compact page and bottom softkeys. The Android 1 image shows the two inset address and search rows, gray section divider, underlined-era blue links, muted number column and small colored icons. The numbered bookmark list informed the Start Page. The Android keyboard overlay in that image was omitted in favor of the Java-style softkeys.
+- [Opera Mini features, March 2009](https://web.archive.org/web/20090308174953/http://www.operamini.com/features/). The overview and virtual mouse descriptions, power scrolling with 2, 4, 6 and 8, zoom with 5 and landscape shortcut *# informed the interaction model.
+- [Opera Mini 4 FAQ, December 2007](https://web.archive.org/web/20071219211629/http://www.operamini.com/help/faq/). This documents the tools hierarchy, mobile view and differences between host phone fonts.
+
+## Fidelity boundaries
+
+I could authenticate period screenshots of 4.2 and the release identity of 4.4. I could not independently establish a complete set of pixel-accurate screenshots of 4.4 running on a specific J2ME handset. Pixel geometry also varied with handset, font and skin. This reconstruction uses native density-independent units, compact system sans-serif, independent bitmap-style drawings and original Pocket Mini branding. The 28 dp title, 30 dp dial rows, 7 dp rail and 36 dp softkey strip allow touch input as well as directional selection. Specific Speed Dial destinations, menu labels, selector shortcuts, tab count, modern permissions and some controls are adaptations. None of the reference screenshots are shipped as application assets.

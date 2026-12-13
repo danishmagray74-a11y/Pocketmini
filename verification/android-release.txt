@@ -1,0 +1,31 @@
+INSTRUMENTATION_RESULT: stream=PASS start page
+PASS no eager WebView
+PASS web schemes
+PASS menu
+PASS search popup
+PASS Speed Dial edit
+PASS slow request
+PASS loading and stop
+PASS cancel load
+PASS JavaScript title
+PASS record history
+PASS bookmark
+PASS directional pointer
+PASS smooth scroll
+PASS find two matches
+PASS archive created
+PASS next page
+PASS back
+PASS second tab
+PASS restore tab
+PASS desktop mode
+PASS zoom selection
+PASS download queued
+PASS download manager listing
+PASS keypad and full screen
+PASS delayed response completes
+PASS offline read without server
+PASS low bandwidth
+ALL PASSED
+
+INSTRUMENTATION_CODE: -1

@@ -1,0 +1,8 @@
+test_allowed_sites (test_reader.ReaderTest.test_allowed_sites) ... ok
+test_invalid_mode (test_reader.ReaderTest.test_invalid_mode) ... ok
+test_reading (test_reader.ReaderTest.test_reading) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.111s
+
+OK

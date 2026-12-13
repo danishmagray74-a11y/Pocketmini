@@ -1,0 +1,11 @@
+<resources>
+    <style name="Classic" parent="android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">#ffffff</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">#710000</item>
+        <item name="android:navigationBarColor">#500000</item>
+        <item name="android:colorAccent">#0048ac</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
