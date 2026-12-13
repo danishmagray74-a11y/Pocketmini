@@ -2,7 +2,7 @@
 
 Browse with the softkeys, numbered Speed Dial and page cursor of a Java ME (J2ME) phone. Pocket Mini brings those controls to Android 8.0 and newer using native Java views and Android System WebView.
 
-**[Download the Android APK](https://github.com/danishmagray74-a11y/Pocketmini/releases/download/v1.0.0/PocketMini.apk)** · [Quick guide (PDF)](https://github.com/danishmagray74-a11y/Pocketmini/releases/download/v1.0.0/PocketMini-Guide.pdf) · [Release notes and checksums](https://github.com/danishmagray74-a11y/Pocketmini/releases/tag/v1.0.0)
+**[Download the Android APK](https://raw.githubusercontent.com/danishmagray74-a11y/Pocketmini/82f1f33dc8990ab8f1c256993fbe189205412f10/PocketMini.apk)** · [Quick guide (PDF)](https://raw.githubusercontent.com/danishmagray74-a11y/Pocketmini/82f1f33dc8990ab8f1c256993fbe189205412f10/PocketMini-Guide.pdf) · [Release notes and checksums](https://github.com/danishmagray74-a11y/Pocketmini/releases/tag/v1.0.0)
 
 Version 1.0 is signed with a test key. See [installation details](#installation) before upgrading.
 
